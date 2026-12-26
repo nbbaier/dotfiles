@@ -38,10 +38,19 @@ export RUSTUP_HOME="$XDG_DATA_HOME/rustup"
 # Go
 export GOPATH="$XDG_DATA_HOME/go"
 
+# .NET
+export DOTNET_CLI_HOME="$XDG_DATA_HOME/dotnet"
+
+# Ruby
+export GEM_HOME="$XDG_DATA_HOME/gem"
+export GEM_SPEC_CACHE="$XDG_CACHE_HOME/gem"
+
 # === Tools === #
 export LESSHISTFILE="$XDG_STATE_HOME/lesshst"
 export PSQL_HISTORY="$XDG_STATE_HOME/psql_history"
-# export DOCKER_CONFIG="$XDG_CONFIG_HOME/docker"
+export PGPASSFILE="$XDG_CONFIG_HOME/pg/pgpass"
+export REDISCLI_HISTFILE="$XDG_DATA_HOME/redis/rediscli_history"
+export SQLITE_HISTORY="$XDG_STATE_HOME/sqlite_history"
 export AWS_SHARED_CREDENTIALS_FILE="$XDG_CONFIG_HOME/aws/credentials"
 export AWS_CONFIG_FILE="$XDG_CONFIG_HOME/aws/config"
 

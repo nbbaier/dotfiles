@@ -1,0 +1,7 @@
+" Having a vimrc disables defaults.vim, so load it explicitly
+unlet! skip_defaults_vim
+source $VIMRUNTIME/defaults.vim
+
+" Keep viminfo out of $HOME
+call mkdir($XDG_STATE_HOME . '/vim', 'p')
+set viminfofile=$XDG_STATE_HOME/vim/viminfo

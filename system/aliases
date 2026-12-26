@@ -355,3 +355,8 @@ mvm() {
 
 alias fold="/opt/homebrew/bin/gfold"
 alias gfold="$HOME/.local/share/cargo/bin/gfold"
+
+# mitmproxy: keep its confdir out of $HOME
+alias mitmproxy='mitmproxy --set confdir="$XDG_CONFIG_HOME/mitmproxy"'
+alias mitmweb='mitmweb --set confdir="$XDG_CONFIG_HOME/mitmproxy"'
+alias mitmdump='mitmdump --set confdir="$XDG_CONFIG_HOME/mitmproxy"'

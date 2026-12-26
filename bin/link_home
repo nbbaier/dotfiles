@@ -10,7 +10,7 @@ if [ -z "$DOTFILES" ]; then
 fi
 
 # Define which directories contain home dotfiles
-homedots=(jq curl zshenv)
+homedots=(jq zshenv)
 
 # Link dotfiles from each defined directory to home
 for dot in $homedots; do
