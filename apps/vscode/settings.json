@@ -419,5 +419,13 @@
 		"https://json-schema.org/": true,
 		"https://biomejs.dev": true
 	},
-	"workbench.colorTheme": "Dark+"
+	"workbench.colorTheme": "Dark+",
+	"yaml.disableSchemaDetection": [
+		"**/.github/workflows/*.yml",
+		"**/.github/workflows/*.yaml",
+		"**/.gitea/workflows/*.yml",
+		"**/.gitea/workflows/*.yaml",
+		"**/.forgejo/workflows/*.yml",
+		"**/.forgejo/workflows/*.yaml"
+	]
 }
