@@ -1,3 +1,5 @@
+config-version = 2
+
 after-login-command   = []
 after-startup-command = []
 start-at-login        = false
@@ -178,4 +180,8 @@ run       = 'layout floating'
 
 [[on-window-detected]]
 if.app-id = 'computer.zo.desktop'
+run       = 'layout floating'
+
+[[on-window-detected]]
+if.app-id = 'com.t3tools.t3code'
 run       = 'layout floating'

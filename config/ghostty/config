@@ -1,16 +1,14 @@
 # theme, colors
 theme = Snazzy Soft
-# theme = Yukinord
+
 background = 282935
 foreground = efefeb
 
-# font, cursor
+# font
+# font-family = MonoLisa
 font-family = FiraMono Nerd Font Mono
 font-size = 14
 font-feature = -calt
-cursor-style = bar
-cursor-style-blink = false
-cursor-opacity = 0.8
 adjust-cursor-thickness = 1
 adjust-underline-position = 10%
 adjust-cell-height = 15%
@@ -50,3 +48,8 @@ keybind = super+backspace=esc:d
 auto-update = download
 auto-update-channel = stable
 keybind = shift+enter=text:\n
+
+# cursor
+cursor-style = bar
+cursor-style-blink = true
+cursor-opacity = 0.8
