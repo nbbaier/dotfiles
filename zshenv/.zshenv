@@ -3,6 +3,10 @@ export XDG_CACHE_HOME="$HOME/.cache"
 export XDG_CONFIG_HOME="$HOME/.config"
 export XDG_DATA_HOME="$HOME/.local/share"
 export XDG_STATE_HOME="$HOME/.local/state"
+# Canonical user bin dir — cargo-dist installers (uv etc.) use this instead of
+# the unnormalized "$XDG_DATA_HOME/../bin" fallback, and skip PATH/shell-rc
+# modification when it's already on PATH.
+export XDG_BIN_HOME="$HOME/.local/bin"
 
 # === General === #
 export DOTFILES="$HOME/.dotfiles"
@@ -68,20 +72,4 @@ export CPPFLAGS="-I$HOMEBREW_PREFIX/opt/sqlite/include"
 export TRY_PATH="$HOME/code/experiments"
 export AMI_INSTALL="$HOME/.ami"
 
-# === PATH (consolidated) === #
-path[1,0]=(
-	"$DOTFILES/bin"
-	"$HOME/.local/bin"
-	"$HOME/.bun/bin"
-	"$HOME/.deno/bin"
-	"$CARGO_HOME/bin"
-	"$HOMEBREW_PREFIX/opt/sqlite/bin"
-	"$HOMEBREW_PREFIX/opt/postgresql@17/bin"
-	"$HOME/.cache/.bun/bin"
-	"$HOME/.opencode/bin"
-	"$AMI_INSTALL/bin"
-	"$GOPATH/bin"
-)
-export PATH
-
-. "$HOME/.vite-plus/env"
+# PATH is assembled in $ZDOTDIR/.zprofile (must run after /etc/zprofile path_helper)
