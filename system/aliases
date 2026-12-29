@@ -206,16 +206,14 @@ alias sqlu="sqlite-utils"
 alias tg="topgrade"
 
 alias vtc="vt clone"
-alias vtco="vt checkout"    # alias gco='git checkout'
-alias vtcb="vt checkout -b" # alias gcb='git checkout -b'
-alias vtvc="vt create"      # alias ghrc='gh repo create'
-alias vts="vt status"       # alias gst='git status --short' (not exact I guess)
-alias vtp="vt push"         # alias gp='git push'
-alias vtl="vt pull"         # alias gl='git pull'
-alias vtb="vt browse"       # alias ghb='gh browse'
-alias vtbl="vt branch"
-
-#  gvtp="gaa && gcm "vt push" && vtp
+alias vtco="vt checkout" # alias gco='git checkout'
+alias vtvc="vt create"   # alias ghrc='gh repo create'
+alias vts="vt status"    # alias gst='git status"
+alias vtb="vt browse"    # alias ghb='gh browse'
+alias vtp="vt push"      # alias gp='git push'
+alias vtl="vt pull"      # alias gl='git pull'
+alias vtpd="vt push --dry-run"
+alias vtld="vt pull --dry-run"
 
 gvtp() {
 	local text="$*"
@@ -315,6 +313,23 @@ alias ccopay='ccusage codex --since $(current_pay_period_start 17) --until $(dat
 
 alias ccot='ccusage codex --since $(date +%Y%m%d) --until $(date +%Y%m%d)'
 alias ccop='ccusage codex --since $(current_pay_period_start 17) --until $(date +%Y%m%d)'
+
+alias ccdtoday='ccusage droid --since $(date +%Y%m%d) --until $(date +%Y%m%d)'
+alias ccdweek='ccusage droid --since $(date -v-monday +%Y%m%d) --until $(date +%Y%m%d)'
+alias ccdmonth='ccusage droid monthly --since $(date +%Y%m01) --until $(date +%Y%m%d)'
+alias ccdpay='ccusage droid --since $(current_pay_period_start 12) --until $(date +%Y%m%d)'
+
+alias ccdt='ccusage droid --since $(date +%Y%m%d) --until $(date +%Y%m%d)'
+alias ccdp='ccusage droid --since $(current_pay_period_start 12) --until $(date +%Y%m%d)'
+
+# OpenCode Go (pay period resets on the 18th)
+alias ccgotoday='ccusage opencode --since $(date +%Y%m%d) --until $(date +%Y%m%d)'
+alias ccgoweek='ccusage opencode --since $(date -v-monday +%Y%m%d) --until $(date +%Y%m%d)'
+alias ccgomonth='ccusage opencode monthly --since $(date +%Y%m01) --until $(date +%Y%m%d)'
+alias ccgopay='ccusage opencode --since $(current_pay_period_start 18) --until $(date +%Y%m%d)'
+
+alias ccgot='ccusage opencode --since $(date +%Y%m%d) --until $(date +%Y%m%d)'
+alias ccgop='ccusage opencode --since $(current_pay_period_start 18) --until $(date +%Y%m%d)'
 
 alias cc="claude"
 alias ccs="claude --model sonnet"
