@@ -1,0 +1,39 @@
+# What bloodline checks, and where it should be linked. See github.com/nbbaier/bloodline.
+# A folder covers each file inside it. A more specific 'from' wins over the folder around it.
+
+[[link]]
+from = "config"
+to = "~/.config"
+
+[[link]]
+from = "zshenv/.zshenv"
+to = "~/.zshenv"
+
+[[link]]
+from = "jq/.jq"
+to = "~/.jq"
+
+[[link]]
+from = "apps/vscode/settings.json"
+to = "~/Library/Application Support/Code/User/settings.json"
+
+[[link]]
+from = "apps/vscode/snippets"
+to = "~/Library/Application Support/Code/User/snippets"
+
+[[link]]
+from = "apps/cursor/settings.json"
+to = "~/Library/Application Support/Cursor/User/settings.json"
+
+# Not linked by the scripts in bin/, so not checked. Uncomment once they are linked.
+#
+# [[link]]
+# from = "apps/vscode/keybindings.json"
+# to = "~/Library/Application Support/Code/User/keybindings.json"
+#
+# Karabiner only notices changes when its whole folder is linked. It keeps its own backups in there,
+# so ignore config/karabiner/automatic_backups in Git first.
+# [[link]]
+# from = "config/karabiner"
+# to = "~/.config/karabiner"
+# whole = true
