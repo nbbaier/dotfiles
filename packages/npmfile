@@ -1,6 +1,5 @@
-@google/gemini-cli
+@humanlayer/cli
 @openai/codex
-agent-browser
 corepack
 npm
 safe-rm

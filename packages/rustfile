@@ -1,11 +1,15 @@
 cargo-cache
 cargo-update
 cfurl
+gfold
 git-graph
 htmlq
 jsongrep
+keifu
+mandible
 mdcat
+rust-ed
 sleek
-spread
+tak-cli
 tex-fmt
 uv-migrator

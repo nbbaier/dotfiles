@@ -2,6 +2,7 @@ adpyke.codesnap
 alefragnani.project-manager
 anthropic.claude-code
 anysphere.cursorpyright
+anysphere.remote-containers
 anysphere.remote-ssh
 astral-sh.ty
 astro-build.astro-vscode
@@ -53,9 +54,12 @@ pandy.bun
 pkief.material-icon-theme
 qwtel.sqlite-viewer
 raillyhugo.one-hunter
+rangav.vscode-thunder-client
 redhat.vscode-xml
 redhat.vscode-yaml
+ripple-ts.ripple-ts-vscode-plugin
 rphlmr.vscode-drizzle-orm
+ryanfurrer.hearth
 sharat.vscode-brewfile
 shardulm94.trailing-spaces
 sheltonlouis.astro-snippets
@@ -63,6 +67,7 @@ sidneys1.gitconfig
 steoates.autoimport
 svelte.svelte-vscode
 tamasfe.even-better-toml
+tiehuis.zig
 unifiedjs.vscode-mdx
 vivaxy.vscode-conventional-commits
 yoavbls.pretty-ts-errors
