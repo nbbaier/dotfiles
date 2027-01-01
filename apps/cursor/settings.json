@@ -5531,7 +5531,7 @@
 	"window.commandCenter": false,
 	"window.confirmSaveUntitledWorkspace": false,
 	"window.titleSeparator": " | ",
-	"workbench.activityBar.location": "hidden",
+	"workbench.activityBar.location": "top",
 	"workbench.agentsWindowButton.enabled": false,
 	"workbench.colorCustomizations": {
 		"activityBar.background": "#22272e",
